@@ -1,0 +1,10 @@
+file 'Screenshot (82).png'
+duration 1
+file 'Screenshot (83).png'
+duration 1
+file 'Screenshot (86).png'
+duration 1
+file 'Screenshot (87).png'
+duration 1
+file 'Screenshot (85).png'
+duration 1

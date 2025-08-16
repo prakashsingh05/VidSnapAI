@@ -1,0 +1,20 @@
+file 'Screenshot (82).png'
+duration 1
+file 'Screenshot (83).png'
+duration 1
+file 'Screenshot 2025-08-05 153227.png'
+duration 1
+file 'Screenshot (82).png'
+duration 1
+file 'Screenshot (82).png'
+duration 1
+file 'Screenshot (83).png'
+duration 1
+file 'Screenshot (84).png'
+duration 1
+file 'Screenshot (83).png'
+duration 1
+file 'Screenshot (82).png'
+duration 1
+file 'Screenshot (82).png'
+duration 1
